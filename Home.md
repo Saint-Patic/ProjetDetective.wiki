@@ -18,7 +18,7 @@ Le système doit être robuste et offrir une sécurité élevée pour protéger 
 ## 4. Intervenants
 • Client : M. Scott, détective.
 • Prestataires : Nathan LEMAIRE, Alexis DEMARCQ, Quentin HENRARD.
-• Coach EPHEC-TI : Mme Van den Schrieck.
+• Coach EPHEC-TI : Mme Van den Schrieck et Mr Dubruille.
 ## 5. Cible / Utilisateurs
 Ce système sera utilisé par :
 • Les enquêteurs du commissariat.
