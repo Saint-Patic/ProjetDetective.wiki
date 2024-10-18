@@ -11,39 +11,61 @@ besoin d’une application pour faciliter son travail.
 ## 3. Objectif du client
 Son besoin est un système de rangement et de suivi des enquêtes sous la forme d’une grande armoire sécurisée
 où il pourra :
+
 • Organiser et classer ses enquêtes.
+
 • Stocker les preuves.
+
 • Surveiller et gérer les suspects.
 Le système doit être robuste et offrir une sécurité élevée pour protéger les données sensibles.
 ## 4. Intervenants
+
 • Client : M. Scott, détective.
+
 • Prestataires : Nathan LEMAIRE, Alexis DEMARCQ, Quentin HENRARD.
+
 • Coach EPHEC-TI : Mme Van den Schrieck et Mr Dubruille.
 ## 5. Cible / Utilisateurs
 Ce système sera utilisé par :
+
 • Les enquêteurs du commissariat.
+
 • Les superviseurs.
+
 • Les experts scientifiques, indépendamment de leur grade.
 1
 ## 6. Demandes fonctionnelles
 ### 6.0.1. Fonctionnalités principales :
+
 - Trier et centraliser les enquêtes ainsi que leurs preuves
+
 - Organiser les enquêtes par critères spécifiés
+
 - Faire des recherches performantes dans le système afin de retrouver rapidement toutes les informations concernant
 un criminel ou une enquête
 ### 6.0.2. Sécurité :
+
 - L’application doit être sécurisé pour éviter les fuites de données sensibles.
+
 - L’application doit être une application sur ordinateur, sans utilisation d’internet
+
 - L’application doit inclure une gestion des grades et des permissions pour chaque employé
 ### 6.0.3. Interface et customisations :
+
 - L’interface doit être instinctive pour tous
+
 - L’interface doit être customisée/customisable pour chaque enquêteur
+
 - L’interface doit s’adapter au type d’enquête en cours
+
 - L’urgence des enquêtes doit pouvoir être gérée en fonction de leurs dates d’ouverture et du type de crime grâce à
 un code couleur
 ### 6.0.4. Longévité et évolutivité :
+
 - Génération de rapports rapide sur les enquêtes
+
 - Sauvegarde automatique des données
+
 - générer et gérer des logs pour chaque modification de chaque enquêtes
 ## 7. Contraintes
 L’application doit se passer d’internet pour des raisons de sécurité des données. Elle doit aussi être accessible par
