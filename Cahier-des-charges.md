@@ -46,18 +46,16 @@ Ce système sera utilisé par :
 un criminel ou une enquête
 ### 6.0.2. Sécurité :
 
-- L’application doit être sécurisée pour éviter les fuites de données sensibles.
+- L’application doit être sécurisée pour éviter les fuites de données sensibles. Elle sera disponible en local sur les ordinateurs
 
-- L’application doit être une application sur ordinateur ou mobile, sans utilisation d’internet
+- L’application doit être une application sur ordinateur
 
 - L’application doit inclure une gestion de grades et de permissions pour chaque employé
+
+- L'application se fera sans utilisation d’internet
 ### 6.0.3. Interface et customisations :
 
-- L’interface doit être instinctive pour tous
-
-- L’interface doit être customisable pour chaque enquêteur
-
-- L’interface doit s’adapter au type d’enquête en cours
+- L’interface doit être simple d'utilisation s
 
 - L’urgence des enquêtes doit pouvoir être gérée en fonction de leur date d’ouverture et du type de crime grâce à
 un code couleur
@@ -68,6 +66,12 @@ un code couleur
 - Sauvegarde automatique des données
 
 - générer et gérer des logs pour chaque modification de chaque enquêtes
+
+
+### 6.0.5. Demandes SMART :
+- Trier les enquêtes et les preuves
+- Implémenter un système de filtrage et de triage sur les dates, les policiers, les criminels ou les preuves
+- Générer un rapport d'enquête à chaque clôture d'enquête 
 ## 7. Contraintes
 L’application doit se passer d’internet pour des raisons de sécurité de données. Elle doit aussi être accessible par
 toute l'équipe en charge de cette dernière en même temps ainsi que par les cadres afin de permettre des présentations d’avancement sur les
@@ -92,12 +96,12 @@ toutes les 2 semaines le mardi à 13h45. Lors de ces réunions, des test seront 
 projet ainsi que des ajustements de ce dernier.
 ## 11. Prototype / MVP
 Le premier prototype/MVP sera un code qui permettra de récupérer différentes enquêtes , qu’elles soient en cours ou
-non, ainsi que les indices, preuves et témoignages associés.
+non, ainsi que les indices, preuves et témoignages associés. Le code sera lancé dans l'invite de commande et grâce à un prompt, il sera possible de récupérer les éléments souhaités.
 
 ## Liens vers les différentes conversations avec le chatbot:
 
-https://chatgpt.com/share/670e5e4b-8e24-8003-8ece-1f6f5050e8f2
+Alexis : https://chatgpt.com/share/670e5e4b-8e24-8003-8ece-1f6f5050e8f2
 
-https://chatgpt.com/share/6713bf16-cbb4-8009-a3ae-9aa59922c640
+Nathan : https://chatgpt.com/share/6713bf16-cbb4-8009-a3ae-9aa59922c640
 
-https://chatgpt.com/share/670e5e40-b268-8011-8afd-e8795bf6ca7b
+Quentin : https://chatgpt.com/share/670e5e40-b268-8011-8afd-e8795bf6ca7b
