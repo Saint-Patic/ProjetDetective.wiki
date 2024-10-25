@@ -3,7 +3,7 @@
 
 
 Le cœur de notre diagramme est l'Enquête(classe). Elle est au cœur du diagramme car elle représente ce que le client veut traiter principalement et ce à quoi tous les autres éléments sont liés directement ou non. C'est notre sujet principal.
-Les Evènements(classe) composent l'enquêtes. Ils reprennent tous les évènements qui se sont passés à partir de l'évènement 0, qui correspond à l'évènement qui ouvre l'enquête.
+Les Evènements(classe) composent les différentes enquêtes. Ils reprennent tous les évènements qui se sont passés à partir de l'évènement 0, qui correspond à l'ouverture de l'enquête.
 
 
 Une enquête, en plus de ses attributs, a des Personne(classe) qui lui sont liées.
