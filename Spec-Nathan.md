@@ -1,3 +1,4 @@
+```python
 def __init__(
     self,
     nom: str,
@@ -10,7 +11,7 @@ def __init__(
     Pré : nom (str), prenom (str), date_de_naissance (str) au format "YYYY-MM-DD", sexe (str) (optionnel), kwargs (dict) (optionnel)
     Post : Crée une instance de la classe Temoin avec les attributs spécifiés
     """
-
+```
 
 def add_temoinage(self, commentaire, date_de_reception):
     """
