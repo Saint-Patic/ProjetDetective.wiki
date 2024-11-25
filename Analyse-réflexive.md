@@ -1,0 +1,7 @@
+## Vue générale
+La méthode de travail de notre groupe est relativement basique. Le projet a été divisé en trois parties que chacun s'occupe. Il ne s'agit pas d'un répartition statique puisque les trois sous-parties s'entrecroisent. Pendant les séances de TP, on discute des quelques problèmes rencontré et de la suite du projet en attribuant à chacun un nouvel objectif en liant avec ces compétences ou les parties du code qu'il comprend le mieux. Si entre deux réunions, l'un des membres bloque sur son code, il ne va pas juste attendre la prochaine réunion pour en parler mais contactera ou préviendra les 2 autres membres concernant son problème 
+
+## Forces et faiblesses
+L'une des forces du groupe est que chaque membre a sa propre manière de réfléchir aux problèmes et de les résoudre. En se consultant pendant les réunions, cette variété permet de couvrir toutes sortes de cas possible. Une autre force est que deux des trois membres connaissaient déjà le python, ce qui a permet de se plonger directement dans le projet. Concernant le troisième membre, le fait qu'il apprenne le langage en même temps que le projet ne facilite pas l'avancement de ce dernier mais il ne se décourage pas et n'attend pas pour poser des questions aux profs ou à son groupe
+
+## Pistes d'améliorations
