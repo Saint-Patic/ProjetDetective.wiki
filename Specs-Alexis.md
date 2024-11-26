@@ -4,10 +4,10 @@ https://github.com/Saint-Patic/ProjetDetective/blob/main/main.py
 
 ```python
 def __init__(self, nom: str, date_de_debut: str, date_de_fin: str, liste_preuves=[], personne_impliquee=[]) -> None:
-    """
-    Pre : nom(str), date_de_debut(str) "YYYY-MM-DD", date_de_fin(str) "YYYY-MM-DD",
-          liste_preuves(list), personne_impliquee(list),
-    Post : Initialisation d'un objet Enquete
+    """    Permet l'initialisation d'une instance de Enquete 
+    Pre : nom est une chaîne != " ", date_de_debut est une chaîne au format "YYYY-MM-DD", date_de_fin est une chaîne au format "YYYY-MM-DD",
+          liste_preuves est une liste qui peut-être vide, personne_impliquee est une liste qui peut-être vide,
+    Post : Initialisation d'une instance Enquete
     """
 ```
 
