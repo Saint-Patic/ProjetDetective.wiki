@@ -23,7 +23,7 @@ def __init__(
 ```python
 def add_temoinage(self, commentaire, date_de_reception):
     """
-    Cette méthode permet d'ajouter dans une liste un couple date: commentaire représentant la date du témoignage et ce qui a été dit
+    Méthode permet d'ajouter dans une liste un couple date: commentaire représentant la date du témoignage et ce qui a été dit
     Pre : commentaire (str), date_de_reception (str) au format "YYYY-MM-DD"
     Post : Ajoute un témoignage à la liste des témoignages du témoin
     """
