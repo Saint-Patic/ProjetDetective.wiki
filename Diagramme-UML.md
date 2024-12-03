@@ -15,6 +15,10 @@ Une enquête, en plus de ses attributs, possède différentes Classes qui hérit
 Chacune de ses classes hérite des attributs de la classe mère Personne(classe) en plus de spécifier ses propres attributs plus relatifs a l'enquête (Comme le grade des employés, la fiabilité d'un témoin, ...).
 Une enquête a également des Preuves(classe) qui lui sont associées. Elles sont identifiée par un ID en plus de leur nom afin d'être retrouvable dans n'importe quelle enquête et pour pouvoir faire des liens entre plusieurs crimes.
 
+## Modifications apportées au diagrammes
+
+Quelques mise à jour apportées aux méthodes et attributs déjà existants et ajout de nouvelles méthodes dans le __main__.
+
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/91513165-3af3-4942-90be-eadec23f0cc8">
 
 
