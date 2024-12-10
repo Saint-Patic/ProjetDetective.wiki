@@ -19,8 +19,7 @@ Une enquête a également des Preuves(classe) qui lui sont associées. Elles son
 
 Quelques mise à jour apportées aux méthodes et attributs déjà existants et ajout de nouvelles méthodes dans le __main__.
 
-<img width="588" alt="image" src="https://github.com/user-attachments/assets/91513165-3af3-4942-90be-eadec23f0cc8">
-
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/748ea090-72e2-4252-b603-8ff6fede2b54">
 
 
 
