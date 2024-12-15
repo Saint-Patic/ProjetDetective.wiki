@@ -4,10 +4,7 @@
 M. Scott est un détective, enquêteur dans la ville de Cyberville. Son travail consiste à traquer les criminels,
 rassembler les preuves et démêler les mystères.
 ## 2. Présentation du projet
-M.Scott trouve que la gestion des enquêtes à Cyberville devient beaucoup trop complexe pour se passer d’un
-système informatique centralisant. Chaque enquête peut comprendre plusieurs suspects, avec plusieurs preuves,
-plusieurs témoignages et plusieurs dossiers impliqués. M.Scott ne peut plus se contenter d’un support papier et a
-besoin d’une application pour faciliter son travail.
+M. Scott rencontre des difficultés croissantes à gérer les enquêtes de Cyberville sans système informatique centralisé. Une enquête peut inclure plusieurs suspects, preuves, témoignages et dossiers annexes. Il souhaite une solution numérique pour remplacer le support papier et simplifier la gestion des enquêtes.
 ## 3. Objectif du client
 Son besoin est un système de rangement et de suivi des enquêtes sous la forme d’une grande armoire sécurisée
 où il pourra :
@@ -38,12 +35,12 @@ Ce système sera utilisé par :
 ## 6. Demandes fonctionnelles
 ### 6.0.1. Fonctionnalités principales :
 
-- Trier et centraliser les enquêtes ainsi que leurs preuves
+- Centraliser les enquêtes, preuves et suspects dans une base de données unique.
 
-- Organiser les enquêtes par critères spécifiques
+- Organiser les enquêtes selon des critères spécifiques (dates, types de crimes, responsables).
 
-- Faire des recherches performantes dans le système afin de retrouver rapidement toutes les informations concernant
-un criminel ou une enquête
+- Offrir un système de recherche performant permettant de retrouver rapidement des informations précises.
+
 ### 6.0.2. Sécurité :
 
 - L’application doit être sécurisée pour éviter les fuites de données sensibles. Elle sera disponible en local sur les ordinateurs
@@ -68,10 +65,11 @@ un code couleur
 - générer et gérer des logs pour chaque modification de chaque enquêtes
 
 
-### 6.0.5. Demandes SMART :
-- Trier les enquêtes et les preuves
-- Implémenter un système de filtrage et de triage sur les dates, les policiers, les criminels ou les preuves
-- Générer un rapport d'enquête à chaque clôture d'enquête 
+### 6.0.5. Reformulation SMART des demandes fonctionnelles :
+- Trier les enquêtes par type de crime, date d’ouverture et responsable principal.
+- Implémenter un système de recherche permettant de retrouver une enquête ou une preuve en moins de 5 secondes.
+- Générer automatiquement un rapport à la clôture d’une enquête, incluant toutes les preuves et conclusions associées.
+- Limiter l’accès aux dossiers sensibles en fonction des grades des utilisateurs.
 ## 7. Contraintes
 L’application doit se passer d’internet pour des raisons de sécurité de données. Elle doit aussi être accessible par
 toute l'équipe en charge de cette dernière en même temps ainsi que par les cadres afin de permettre des présentations d’avancement sur les
@@ -91,12 +89,18 @@ Le projet sera suivi au fur et à mesure de son avancement afin de créer une ap
 du client.
 2
 ## 10. Planification
-La deadline du projet est pour la S12, c’est à dire la semaine du 9 décembre 2024. Une réunion sera planifiée pour
+La deadline du projet est pour la S14, c’est à dire la semaine du 16 décembre 2024. Une réunion sera planifiée pour
 toutes les 2 semaines le mardi à 13h45. Lors de ces réunions, des test seront effectués afin de vérifier l’avancement du
 projet ainsi que des ajustements de ce dernier.
 ## 11. Prototype / MVP
-Le premier prototype/MVP sera un code qui permettra de récupérer différentes enquêtes , qu’elles soient en cours ou
-non, ainsi que les indices, preuves et témoignages associés. Le code sera lancé dans l'invite de commande et grâce à un prompt, il sera possible de récupérer les éléments souhaités.
+Le premier prototype (MVP) sera une application en ligne de commande permettant :
+1. Ajout d’enquêtes : Possibilité de créer des enquêtes avec des champs tels que nom, date d’ouverture, priorité et type de crime.
+1. Ajout d’éléments à une enquête : Ajout de suspects, preuves et témoignages à une enquête existante.
+1. Recherche : Rechercher une enquête précise via un prompt par nom, date ou priorité.
+1. Visualisation : Affichage des détails complets d’une enquête, incluant tous les éléments liés (suspects, preuves, témoignages).
+1. Exportation : Génération d’un rapport texte pour une enquête précise.
+
+Ce MVP sera exécuté via l’invite de commande et permettra de tester les principales fonctionnalités avant de développer une interface graphique.
 
 ## Liens vers les différentes conversations avec le chatbot:
 
